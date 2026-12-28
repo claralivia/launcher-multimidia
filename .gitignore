@@ -1,0 +1,12 @@
+.gradle/
+build/
+local.properties
+.kotlin/
+.idea/
+*.apk
+*.keystore
+
+# dados pessoais de quem usa (ver profile.example.properties)
+app/src/main/assets/profile.properties
+app/src/main/assets/owner_photo.jpg
+app/src/main/assets/owner_qr.png
