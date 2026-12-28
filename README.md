@@ -58,7 +58,7 @@ app/src/main/java/dev/claralivia/launcher/
 
 ### App de música
 
-Música e reconhecimento de voz ficam em um aplicativo separado, que não faz parte deste repositório. A conversa entre os dois é por broadcasts explícitos e um serviço, descritos em [`CompanionApp.kt`](app/src/main/java/dev/claralivia/launcher/music/CompanionApp.kt). Sem ele, o launcher funciona normalmente e o bloco de música avisa que o app não está instalado.
+Música e reconhecimento de voz ficam em um aplicativo separado, o [musica-multimidia](https://github.com/claralivia/musica-multimidia). A conversa entre os dois é por broadcasts explícitos e um serviço, descritos em [`CompanionApp.kt`](app/src/main/java/dev/claralivia/launcher/music/CompanionApp.kt). Sem ele, o launcher funciona normalmente e o bloco de música avisa que o app não está instalado.
 
 ## Pré-requisitos
 
