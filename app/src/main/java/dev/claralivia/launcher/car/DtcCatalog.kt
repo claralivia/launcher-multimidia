@@ -1,0 +1,88 @@
+package dev.claralivia.launcher.car
+
+/** Plain-Portuguese meanings for the most common generic OBD2 fault codes. */
+object DtcCatalog {
+    private val names = mapOf(
+        "P0011" to "Comando do variador do comando (admissão) adiantado",
+        "P0016" to "Correlação entre sensor de rotação e de fase",
+        "P0030" to "Aquecimento da sonda lambda 1 (a montante)",
+        "P0087" to "Pressão do combustível muito baixa",
+        "P0101" to "Sensor de fluxo/massa de ar fora da faixa",
+        "P0102" to "Sensor de fluxo de ar com sinal baixo",
+        "P0103" to "Sensor de fluxo de ar com sinal alto",
+        "P0105" to "Sensor de pressão do coletor (MAP) com defeito",
+        "P0106" to "Sensor MAP fora da faixa",
+        "P0107" to "Sensor MAP com sinal baixo",
+        "P0108" to "Sensor MAP com sinal alto",
+        "P0110" to "Sensor de temperatura do ar de admissão com defeito",
+        "P0112" to "Sensor de temperatura do ar com sinal baixo",
+        "P0113" to "Sensor de temperatura do ar com sinal alto",
+        "P0115" to "Sensor de temperatura da água com defeito",
+        "P0117" to "Sensor de temperatura da água com sinal baixo",
+        "P0118" to "Sensor de temperatura da água com sinal alto",
+        "P0120" to "Sensor de posição da borboleta/pedal com defeito",
+        "P0121" to "Sensor da borboleta fora da faixa",
+        "P0122" to "Sensor da borboleta com sinal baixo",
+        "P0123" to "Sensor da borboleta com sinal alto",
+        "P0125" to "Motor demora a atingir a temperatura de trabalho",
+        "P0128" to "Válvula termostática (temperatura do motor baixa)",
+        "P0130" to "Sonda lambda 1 com defeito",
+        "P0131" to "Sonda lambda 1 com sinal baixo",
+        "P0132" to "Sonda lambda 1 com sinal alto",
+        "P0133" to "Sonda lambda 1 com resposta lenta",
+        "P0134" to "Sonda lambda 1 sem atividade",
+        "P0135" to "Aquecimento da sonda lambda 1",
+        "P0136" to "Sonda lambda 2 (a jusante) com defeito",
+        "P0141" to "Aquecimento da sonda lambda 2",
+        "P0171" to "Mistura pobre (muito ar ou pouco combustível)",
+        "P0172" to "Mistura rica (muito combustível)",
+        "P0201" to "Injetor do cilindro 1 com defeito",
+        "P0202" to "Injetor do cilindro 2 com defeito",
+        "P0203" to "Injetor do cilindro 3 com defeito",
+        "P0261" to "Injetor do cilindro 1 com sinal baixo",
+        "P0300" to "Falhas de ignição em vários cilindros",
+        "P0301" to "Falha de ignição no cilindro 1",
+        "P0302" to "Falha de ignição no cilindro 2",
+        "P0303" to "Falha de ignição no cilindro 3",
+        "P0304" to "Falha de ignição no cilindro 4",
+        "P0325" to "Sensor de detonação com defeito",
+        "P0335" to "Sensor de rotação (virabrequim) com defeito",
+        "P0336" to "Sensor de rotação fora da faixa",
+        "P0340" to "Sensor de fase (comando) com defeito",
+        "P0341" to "Sensor de fase fora da faixa",
+        "P0351" to "Bobina de ignição do cilindro 1",
+        "P0352" to "Bobina de ignição do cilindro 2",
+        "P0353" to "Bobina de ignição do cilindro 3",
+        "P0420" to "Catalisador com eficiência abaixo do esperado",
+        "P0440" to "Sistema de emissões evaporativas com defeito",
+        "P0441" to "Fluxo da purga do canister incorreto",
+        "P0442" to "Pequeno vazamento no sistema evaporativo (tampa do tanque?)",
+        "P0443" to "Válvula de purga do canister com defeito",
+        "P0455" to "Grande vazamento no sistema evaporativo (tampa do tanque?)",
+        "P0456" to "Pequeníssimo vazamento no sistema evaporativo",
+        "P0500" to "Sensor de velocidade do veículo com defeito",
+        "P0505" to "Controle da marcha lenta com defeito",
+        "P0506" to "Marcha lenta mais baixa que o esperado",
+        "P0507" to "Marcha lenta mais alta que o esperado",
+        "P0562" to "Tensão do sistema elétrico baixa",
+        "P0563" to "Tensão do sistema elétrico alta",
+        "P0601" to "Erro de memória da central de injeção",
+        "P0605" to "Erro de memória ROM da central",
+        "P0627" to "Circuito da bomba de combustível",
+        "P0645" to "Circuito do relé do compressor do ar-condicionado",
+        "P0650" to "Circuito da lâmpada de falha (MIL)",
+        "P0700" to "Sistema de transmissão com defeito",
+        "P1100" to "Sensor de fluxo de ar (fabricante)",
+        "U0100" to "Sem comunicação com a central do motor",
+        "U0121" to "Sem comunicação com o ABS",
+    )
+
+    fun describe(code: String): String = names[code] ?: when {
+        code.startsWith("P0") -> "Código genérico de motor/transmissão — pesquise ou leve à oficina"
+        code.startsWith("P1") || code.startsWith("P3") -> "Código específico do fabricante — leve à oficina"
+        code.startsWith("C") -> "Chassi (freios, direção, suspensão)"
+        code.startsWith("B") -> "Carroceria (airbag, conforto)"
+        code.startsWith("U") -> "Comunicação entre módulos"
+        else -> "Sem descrição cadastrada"
+    }
+}

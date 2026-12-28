@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Início</string>
+    <!-- label shown by the unit's steering-wheel settings -->
+    <string name="assist_label">TXE</string>
+
+    <string name="section_home">início</string>
+    <string name="section_music">música</string>
+    <string name="section_car">carro</string>
+    <string name="section_apps">apps</string>
+
+    <string name="home_description">Tela inicial</string>
+    <string name="profile_headline">Bora rodar?</string>
+    <string name="profile_qr_caption">Meu portfólio no QR</string>
+    <string name="voice_button">Falar</string>
+    <string name="all_apps">Todos os apps</string>
+    <string name="secret_hint">Tem coisa escondida aqui.</string>
+    <string name="cannot_open">Não foi possível abrir</string>
+
+    <string name="music_not_installed">Instale o app Música</string>
+    <string name="music_idle">Nada tocando</string>
+    <string name="music_pick">Toque para escolher</string>
+
+    <string name="gauge_engine">MOTOR</string>
+    <string name="gauge_battery">BATERIA</string>
+    <string name="tap_to_connect">Toque para conectar</string>
+
+    <string name="wake_word_on">Ativação por voz ligada (diga: ei agá bê vinte)</string>
+    <string name="wake_word_off">Ativação por voz desligada (só pelo botão)</string>
+    <string name="welcome_on">Voz de boas-vindas ligada</string>
+    <string name="welcome_off">Voz de boas-vindas desligada</string>
+
+    <string name="assistant_loading">Preparando a voz…</string>
+    <string name="assistant_listening">Pode falar agora</string>
+    <string name="assistant_thinking">Entendendo…</string>
+    <string name="assistant_choosing">Escolha: diga um, dois… ou toque</string>
+    <string name="assistant_text_only">voz indisponível — só texto</string>
+    <string name="assistant_needs_player">Instale o app Música</string>
+    <string name="close">Fechar</string>
+    <string name="cancel">Cancelar</string>
+
+    <string name="voice_time">São %1$d horas e %2$d minutos</string>
+    <string name="voice_date">Hoje é %1$s</string>
+    <string name="voice_temperature">Está fazendo %1$d graus%2$s</string>
+    <string name="voice_reading_time">Leitura das %1$s</string>
+    <string name="voice_no_temperature">Ainda não tenho a temperatura</string>
+    <string name="voice_opening">Abrindo</string>
+    <string name="voice_app_not_found">Não encontrei esse aplicativo</string>
+
+    <string name="car_title">Meu carro</string>
+    <string name="connect_scanner">Conectar scanner</string>
+    <string name="change_scanner">Trocar scanner</string>
+    <string name="read_faults">Ler falhas</string>
+    <string name="reading_faults">Lendo falhas…</string>
+    <string name="disconnect">Desconectar</string>
+    <string name="tile_temperature">Temperatura</string>
+    <string name="tile_battery">Bateria</string>
+    <string name="tile_consumption">Consumo estimado</string>
+    <string name="tile_throttle">Acelerador</string>
+    <string name="check_engine_on">Luz de injeção ACESA</string>
+    <string name="check_engine_off">Motor sem alertas</string>
+
+    <string name="status_connecting">Conectando em %1$s…</string>
+    <string name="status_waiting">Scanner conectado, aguardando o carro…</string>
+    <string name="status_connected">OBD2 conectado</string>
+    <string name="status_unreachable">Scanner sem resposta — tentando de novo</string>
+    <string name="status_bluetooth_off">Bluetooth desligado</string>
+    <string name="status_off">Scanner OBD2 desligado</string>
+
+    <string name="scanner_title">Scanner OBD2</string>
+    <string name="scanner_searching">Procurando o scanner…</string>
+    <string name="scanner_pick">Toque no scanner</string>
+    <string name="scanner_none">Não achei nenhum aparelho</string>
+    <string name="scanner_pairing">Pareando…</string>
+    <string name="scanner_without_pairing">Sem pareamento. Conectando direto…</string>
+    <string name="bluetooth_unavailable">Esta multimídia não deixa os aplicativos usarem o Bluetooth.</string>
+    <string name="bluetooth_off">Ligue o Bluetooth da multimídia e tente de novo.</string>
+
+    <string name="faults_title">Falhas do motor</string>
+    <string name="faults_need_car">Conecte o scanner e ligue a ignição para ler as falhas.</string>
+    <string name="faults_unreadable">Não consegui ler. Tente de novo.</string>
+    <string name="faults_none">Nenhuma falha gravada. Tudo certo!</string>
+
+    <string name="drawer_title">Todos os apps.</string>
+    <string name="search">Buscar</string>
+    <string name="app_open">Abrir</string>
+    <string name="app_info">Informações do app</string>
+    <string name="app_uninstall">Desinstalar</string>
+    <string name="app_system">app do sistema (não pode ser removido)</string>
+</resources>
